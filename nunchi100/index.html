@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>눈치게임 100</title>
+<meta name="theme-color" content="#ffd21a"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">  <script type="module" crossorigin src="./assets/index-DorEhyBF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CGU1pCDa.css">
+</head><body>
+<main>
+<header><h1>눈치게임 100</h1></header>
+<div class="tools">
+<nav><button id="t-all">혼자</button><button id="t-pals">친구방</button></nav>
+<button class="ic" id="snd" aria-label="소리"></button>
+<button class="ic" id="rank" aria-label="랭킹 보기" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V13h6v8M9 21V5h6v16M15 21v-6h6v6z"/></svg></button>
+<button id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"/></svg>공유</button>
+</div>
+<p class="bub" id="bub" aria-live="polite">눈치봇들 모이는 중…</p>
+<svg id="face" viewBox="0 -12 360 148" role="img" aria-label="카드 뒤에서 눈치 보는 다섯 캐릭터"></svg>
+<section class="card" id="card"></section>
+<ul class="rules"><li><b>탈락</b>누구랑 겹치면</li><li><b>생존</b>나 혼자 골랐으면</li><li><b>1등</b>생존자 중 제일 작으면</li></ul>
+<p class="sample" id="sample"></p>
+</main>
+<div id="ask" hidden><div role="alertdialog" aria-modal="true" aria-labelledby="askt"><p class="big" id="askt"></p><div class="row"><button class="sub" id="askn">계속 하기</button><button class="main" id="asky"></button></div></div></div>
+<div id="toast" role="status"></div>
+</body></html>
